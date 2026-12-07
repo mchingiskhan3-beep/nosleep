@@ -1,0 +1,6 @@
+# runtime state, never commit
+sessions/
+*.log
+.watchdog-checked
+*.bak
+.DS_Store
